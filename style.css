@@ -1,0 +1,245 @@
+\* {
+ box-sizing: border-box;
+}
+
+body {
+ background-color: #10251c;
+ font-family: 'Plus Jakarta Sans', sans-serif;
+ line-height: 1.6;
+ background-image: radial-gradient(ellipse at top, #214b35 0%, #10251c 55%);
+ color: #f1f5e8;
+ display: grid;
+ margin: 0;
+ gap: 1em;
+ padding: .5em;
+
+ grid-template:
+ "Title Title Title . . ." 5vh
+ "Hero Hero Hero Hero Hero Hero" 60vh
+ "Carousel Carousel Carousel Carousel Carousel Carousel" 500px
+ "Video1 Video1 Video1 Video1 . ." 40vh
+ ". Video2 Video2 Video2 Video2 ." 40vh
+ ". . Video3 Video3 Video3 Video3" 40vh
+ "Description Description Description Description Photo Photo" 40vh
+ / 1fr 1fr 1fr 1fr 1fr 1fr;
+}
+
+body > div {
+ padding: .05em;
+ gap: 1em ;
+ border: 3px solid #c7ef9b;
+ border-radius: 24px;
+ overflow: hidden;
+ background: linear-gradient(135deg, #c9e9a2, #70b878 58%, #438968);
+ color: #142a1e;
+ box-shadow: 0 12px 30px #06120c66;
+ transition: opacity 2s ease-in-out;
+}
+
+#Hero {
+ background: radial-gradient(circle at 75% 25%, #d9ff9d, #80cc71 40%, #397f5a);
+ border-color: #e0ffb3;
+ grid-area: Hero;
+}
+
+#Hero img {
+ width: 100%;
+ height: 100%;
+ object-fit: cover;
+ object-position: center 65%;
+ border-radius: 20px;
+}
+
+#Title {
+ background: linear-gradient(110deg, #e1efc9, #b5d895);
+ grid-area: Title;
+ text-align: center;
+ font-family: 'Fraunces', serif;
+ font-size: 1.2em ;
+ display: grid; 
+}
+
+#Carousel {
+ background: linear-gradient(115deg, #276748, #174b39);
+ border-color: #82c78b;
+ color: #f1f5e8;
+ grid-area: Carousel;
+
+ position: relative;
+ overflow: hidden;
+ padding: 0;
+ 
+}
+
+
+#frame {
+ width: 100%;
+ height: 100%;
+ overflow: hidden;
+ padding: 0;
+ border: none;
+ box-shadow: none;
+}
+
+
+#frieze {
+ height: 100%;
+ width: 300%;
+ display: flex;
+ padding: 0;
+ border: none;
+ box-shadow: none;
+ transition: transform .5s ease-in-out;
+}
+
+
+.slide {
+ flex: 0 0 100%;
+ width: 100%;
+ height: 100%;
+ padding: 0;
+ border: none;
+ box-shadow: none;
+}
+
+.slide img {
+ width: 100%;
+ height: 100%;
+ object-fit: cover;
+}
+.slide img[alt="Second image"] {
+ width: 100%;
+ height: 100%;
+ object-fit: cover;
+ object-position: center 80%;
+}
+.slide img[alt="Third image"] {
+ width: 100%;
+ height: 100%;
+ object-fit: cover;
+ object-position: center 100%;
+}
+
+
+#Carousel button {
+ position: absolute;
+ top: 50%;
+ transform: translateY(-50%);
+ z-index: 5;
+
+ background: rgba(80, 80, 80, 0.55);
+ color: white;
+ border: none;
+ border-radius: 50px;
+
+ font-size: 2.5em;
+ padding: 12px 20px;
+ cursor: pointer;
+}
+
+#back {
+ left: 15px;
+}
+
+#forward {
+ right: 15px;
+}
+
+#Carousel button:hover {
+ background: rgba(50, 50, 50, 0.8);
+}
+
+#Video1 {
+ background: linear-gradient(135deg, #326d4e, #4d9568);
+ border-color: #87c890;
+ color: #f1f5e8;
+ grid-area: Video1;
+ padding: 0; 
+ overflow: hidden; 
+}
+
+#Video1 iframe {
+ width: 100%;
+ height: 100%;
+ display: block; 
+}
+
+#Video2 {
+ background: linear-gradient(135deg, #326d4e, #4d9568);
+ border-color: #87c890;
+ color: #f1f5e8;
+ grid-area: Video2;
+ padding: 0; 
+ overflow: hidden; 
+}
+
+#Video2 iframe {
+ width: 100%;
+ height: 100%;
+ display: block; 
+}
+
+#Video3 {
+ background: linear-gradient(135deg, #326d4e, #4d9568);
+ border-color: #87c890;
+ color: #f1f5e8;
+ grid-area: Video3;
+ padding: 0; 
+ overflow: hidden; 
+}
+
+#Video3 iframe {
+ width: 100%;
+ height: 100%;
+ display: block; 
+}
+
+#Description {
+ background: linear-gradient(135deg, #dcebc7, #a8d19b);
+ grid-area: Description;
+ height: 500px;
+ display: block; 
+ text-align: left;
+ font-size: 1.25em;
+ padding: .1em .1em; 
+ overflow-y: auto; 
+}
+
+#Photo {
+ background: linear-gradient(135deg, #c5eb8b, #70bd79 65%, #418b67);
+ border-color: #d8f8a7;
+ display: grid;
+ grid-area: Photo;
+ text-align: center;
+ place-items: center;
+ height: 500px ;
+ overflow: hidden;
+}
+#Photo img {
+ width: 110%;
+ height: 110%;
+ object-fit: cover;
+ border-radius: 20px;
+}
+
+
+
+button {
+ font-size: 3em;
+ font-weight: bold;
+ color: darkgray;
+ cursor: pointer;
+}
+
+#frame {
+ width: 100%;
+ height: 100%;
+ overflow: hidden;
+}
+
+#frieze {
+ display: flex;
+ width: 100%;
+ height: 100%;
+ transition: transform .5s ease-in-out;
+}
